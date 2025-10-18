@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CODECRAFT_FS_03 - Local Store E-commerce</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>CODECRAFT Store</h1>
+            <nav>
+                <ul>
+                    <li><a href="#" class="nav-link" data-page="home">Home</a></li>
+                    <li><a href="#" class="nav-link" data-page="products">Products</a></li>
+                    <li><a href="#" class="nav-link" data-page="cart">Cart <span id="cart-count">0</span></a></li>
+                    <li><a href="#" class="nav-link" data-page="orders">Orders</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="home-page" class="page active">
+            <h2>Welcome to CODECRAFT Store</h2>
+            <p>Your one-stop shop for all your needs!</p>
+        </section>
+
+        <section id="products-page" class="page">
+            <div id="filters">
+                <h2>Filter Products</h2>
+                <div>
+                    <label>Sort by:</label>
+                    <select id="sort-select">
+                        <option value="default">Default</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="name">Name</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Category:</label>
+                    <select id="category-select">
+                        <option value="all">All</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="clothing">Clothing</option>
+                        <option value="home">Home & Kitchen</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="products-container">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+        </section>
+
+        <section id="cart-page" class="page">
+            <h2>Your Shopping Cart</h2>
+            <div id="cart-items">
+                <!-- Cart items will appear here -->
+            </div>
+            <div id="cart-total">
+                Total: $<span id="total-price">0.00</span>
+            </div>
+            <button id="checkout-btn">Checkout</button>
+        </section>
+
+        <section id="orders-page" class="page">
+            <h2>Your Orders</h2>
+            <div id="orders-container">
+                <!-- Orders will appear here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 CODECRAFT Store. All rights reserved.</p>
+            <div id="support">
+                <h3>Customer Support</h3>
+                <p>Email: support@codecraftstore.com</p>
+                <p>Phone: (123) 456-7890</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
